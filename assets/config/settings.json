@@ -1,0 +1,5 @@
+{
+	"desired_ratio": 0.5625,
+	"conf_threshold": 0.3,
+	"split_duration": 60
+}

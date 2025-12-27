@@ -1,0 +1,10 @@
+{
+	"video_input": "assets/videos/main/main2.mp4",
+	"yolo_model_path": "weights/best.pt",
+	"vertical_video_path": "dist/videos/vertical_main.mp4",
+	"audio_wav": "dist/audio/main.wav",
+	"subtitle_json": "dist/subtitles/main.json",
+	"fixed_subtitle_json": "dist/subtitles/main_fixed.json",
+	"final_output": "final/videos/final_output.mp4",
+	"background_img": "assets/photos/backgrounds/background_1.jpg"
+}

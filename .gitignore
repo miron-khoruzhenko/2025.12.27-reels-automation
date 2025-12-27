@@ -1,0 +1,14 @@
+/**/tempCodeRunnerFile.py
+/**/tempCodeRunnerFile.json
+**/__pycache__/
+/.pt1
+/assets/videos/backgrounds/*.mp4
+/assets/videos/main/*.mp4
+/**/*.mp4
+/**/*.wav
+/**/*.jpg
+/**/*.png
+/**/*.jpeg
+/**/*.gif
+/**/*.log
+/weights/*.pt

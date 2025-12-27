@@ -1,0 +1,16 @@
+{
+	"video_input_path": "assets/videos/main/main.mp4",
+	"yolo_model_path_large": "weights/best.pt",
+	"yolo_model_path_nano_50": "weights/nano_model_50.pt",
+	"yolo_model_path_nano_255": "weights/nano_model_255.pt",
+	"vertical_video_path": "dist/videos/vertical_main.mp4",
+	"audio_wav_path": "dist/audio/main.wav",
+	"subtitle_json_path": "dist/subtitles/main.json",
+	"fixed_subtitle_json_path": "dist/subtitles/main_fixed.json",
+	"final_output_path": "final/videos/final_output.mp4",
+	"background_img_path": "assets/photos/backgrounds/background_1.jpg",
+	"font_path": "assets/fonts/Roboto-Regular.ttf",
+	"desired_ratio": 0.5625,
+	"conf_threshold": 0.3,
+	"split_duration": 42
+}
